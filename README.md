@@ -2,7 +2,7 @@
 
 <!-- Flagship Obsidian Liquid-Glass Hero -->
 <a href="https://github.com/prashanttsri">
-  <img src="./assets/obsidian-hero.svg" width="100%" alt="Prashant Srivastava — Building Beyond the Code. Exploring software engineering, cloud infrastructure, automation, and scalable digital systems." />
+  <img src="./assets/obsidian-hero.svg?v=vscode" width="100%" alt="Prashant Srivastava — Building Beyond the Code. Exploring software engineering, cloud infrastructure, automation, and scalable digital systems." />
 </a>
 
 <br/>
