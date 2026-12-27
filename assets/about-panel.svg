@@ -19,6 +19,12 @@
       <stop offset="50%" stop-color="#F5F5F7" stop-opacity="0.42" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
+    <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="28%" stop-color="#B794F6" stop-opacity="0.65" />
+      <stop offset="60%" stop-color="#8B5CF6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
   </defs>
   <rect x="2" y="2" width="1196" height="182" rx="18" fill="url(#abBg)" stroke="url(#abBorder)" stroke-width="1.2" />
   <rect x="2" y="2" width="1196" height="182" rx="18" fill="url(#abGlow)" />
@@ -33,5 +39,17 @@
   <!-- Subtle bottom metadata chips -->
   <g transform="translate(48, 154)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#BFC3CC">
     <text x="0" y="0">FOCUS: AWS · DOCKER · KUBERNETES · CI/CD · LINUX</text>
+  </g>
+
+  <!-- Blinking traveling star along border -->
+  <g>
+    <animateMotion dur="13s" begin="-3s" repeatCount="indefinite" path="M20,2 H1180 A18,18 0 0 1 1198,20 V166 A18,18 0 0 1 1180,184 H20 A18,18 0 0 1 2,166 V20 A18,18 0 0 1 20,2 Z" />
+    <circle cx="0" cy="0" r="9" fill="url(#starGlow)">
+      <animate attributeName="r" values="6;11;6" dur="1.7s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;1;0.45;0.95;0.5" dur="1.7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="0" cy="0" r="2" fill="#FFFFFF">
+      <animate attributeName="r" values="1.5;2.4;1.5" dur="1.7s" repeatCount="indefinite" />
+    </circle>
   </g>
 </svg>

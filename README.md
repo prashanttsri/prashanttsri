@@ -9,21 +9,7 @@
 
 <!-- Primary Navigation & Social Links (Self-Hosted Glass SVGs — Zero Rate-Limiting) -->
 <p>
-  <a href="https://github.com/prashanttsri">
-    <img src="./assets/social-github.svg" height="40" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/prashant-srivastava-a08982282/">
-    <img src="./assets/social-linkedin.svg" height="40" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://instagram.com/prashanttsri">
-    <img src="./assets/social-instagram.svg" height="40" alt="Instagram" />
-  </a>
-  &nbsp;
-  <a href="mailto:prashantsri2004@gmail.com">
-    <img src="./assets/social-email.svg" height="40" alt="Email" />
-  </a>
+  <a href="https://github.com/prashanttsri"><img src="./assets/social-github.svg" height="40" alt="GitHub" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/prashant-srivastava-a08982282/"><img src="./assets/social-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://instagram.com/prashanttsri"><img src="./assets/social-instagram.svg" height="40" alt="Instagram" /></a>&nbsp;&nbsp;<a href="mailto:prashantsri2004@gmail.com"><img src="./assets/social-email.svg" height="40" alt="Email" /></a>
 </p>
 
 </div>
@@ -157,21 +143,7 @@
 <p>Open to collaborating on cloud infrastructure, DevOps automation, and software engineering projects.</p>
 
 <p>
-  <a href="https://github.com/prashanttsri">
-    <img src="./assets/social-github.svg" height="40" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/prashant-srivastava-a08982282/">
-    <img src="./assets/social-linkedin.svg" height="40" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://instagram.com/prashanttsri">
-    <img src="./assets/social-instagram.svg" height="40" alt="Instagram" />
-  </a>
-  &nbsp;
-  <a href="mailto:prashantsri2004@gmail.com">
-    <img src="./assets/social-email.svg" height="40" alt="Email" />
-  </a>
+  <a href="https://github.com/prashanttsri"><img src="./assets/social-github.svg" height="40" alt="GitHub" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/prashant-srivastava-a08982282/"><img src="./assets/social-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://instagram.com/prashanttsri"><img src="./assets/social-instagram.svg" height="40" alt="Instagram" /></a>&nbsp;&nbsp;<a href="mailto:prashantsri2004@gmail.com"><img src="./assets/social-email.svg" height="40" alt="Email" /></a>
 </p>
 
 <br/>

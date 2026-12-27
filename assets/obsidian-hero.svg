@@ -89,6 +89,14 @@
       <stop offset="100%" stop-color="#92949F" />
     </linearGradient>
 
+    <!-- Soft traveling star halo -->
+    <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="28%" stop-color="#B794F6" stop-opacity="0.65" />
+      <stop offset="60%" stop-color="#8B5CF6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+
     <!-- Clip inside panel -->
     <clipPath id="panelClip">
       <rect x="24" y="22" width="1152" height="396" rx="22" />
@@ -123,8 +131,8 @@
     <circle cx="640" cy="76" r="1.0" fill-opacity="0.22" />
   </g>
 
-  <!-- Right Side: Futuristic Liquid-Glass 3D Sculpture -->
-  <g transform="translate(918, 220)" clip-path="url(#panelClip)">
+  <!-- Right Side: Futuristic Liquid-Glass 3D Sculpture (no local clip offset!) -->
+  <g transform="translate(918, 220)">
     <!-- Ambient drop shadow base -->
     <ellipse cx="0" cy="138" rx="110" ry="14" fill="#000000" fill-opacity="0.55" />
 
@@ -183,5 +191,17 @@
     <path d="M1156 54 V42 H1144" />
     <path d="M44 386 V398 H56" />
     <path d="M1156 386 V398 H1144" />
+  </g>
+
+  <!-- Blinking traveling star along entire panel border -->
+  <g>
+    <animateMotion dur="14s" repeatCount="indefinite" path="M46,22 H1154 A22,22 0 0 1 1176,44 V396 A22,22 0 0 1 1154,418 H46 A22,22 0 0 1 24,396 V44 A22,22 0 0 1 46,22 Z" />
+    <circle cx="0" cy="0" r="10" fill="url(#starGlow)">
+      <animate attributeName="r" values="7;12;7" dur="1.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.55;1;0.45;0.95;0.55" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="0" cy="0" r="2.2" fill="#FFFFFF">
+      <animate attributeName="r" values="1.6;2.6;1.6" dur="1.8s" repeatCount="indefinite" />
+    </circle>
   </g>
 </svg>
