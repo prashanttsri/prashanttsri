@@ -12,16 +12,18 @@
 
 <br/>
 
-<!-- Monochrome Glass Social Pills -->
+<!-- Self-Hosted Obsidian Glass Social Pills (Zero Rate-Limiting) -->
 <p>
   <a href="https://www.linkedin.com/in/prashant-srivastava-a08982282/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0B0B0F?style=for-the-badge&logo=linkedin&logoColor=F4F4F5" alt="LinkedIn" />
+    <img src="./social-linkedin.svg" height="40" alt="LinkedIn" />
   </a>
+  &nbsp;
   <a href="https://instagram.com/prashanttsri">
-    <img src="https://img.shields.io/badge/INSTAGRAM-0B0B0F?style=for-the-badge&logo=instagram&logoColor=F4F4F5" alt="Instagram" />
+    <img src="./social-instagram.svg" height="40" alt="Instagram" />
   </a>
+  &nbsp;
   <a href="mailto:prashantsri2004@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-0B0B0F?style=for-the-badge&logo=gmail&logoColor=F4F4F5" alt="Email" />
+    <img src="./social-email.svg" height="40" alt="Email" />
   </a>
 </p>
 
@@ -65,65 +67,7 @@
 
 ### `02` — Stack
 
-<div align="center">
-
-<table width="100%">
-  <tr>
-    <td width="22%"><strong>Cloud & Platforms</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/AWS-0B0B0F?style=flat-square&logo=amazonwebservices&logoColor=F4F4F5" alt="AWS" />
-      <img src="https://img.shields.io/badge/Cloudflare-0B0B0F?style=flat-square&logo=cloudflare&logoColor=F4F4F5" alt="Cloudflare" />
-      <img src="https://img.shields.io/badge/Google_Cloud-0B0B0F?style=flat-square&logo=googlecloud&logoColor=F4F4F5" alt="Google Cloud" />
-      <img src="https://img.shields.io/badge/Netlify-0B0B0F?style=flat-square&logo=netlify&logoColor=F4F4F5" alt="Netlify" />
-      <img src="https://img.shields.io/badge/Oracle-0B0B0F?style=flat-square&logo=oracle&logoColor=F4F4F5" alt="Oracle" />
-      <img src="https://img.shields.io/badge/OpenStack-0B0B0F?style=flat-square&logo=openstack&logoColor=F4F4F5" alt="OpenStack" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>DevOps & CI/CD</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/GitHub_Actions-0B0B0F?style=flat-square&logo=githubactions&logoColor=F4F4F5" alt="GitHub Actions" />
-      <img src="https://img.shields.io/badge/GitLab_CI-0B0B0F?style=flat-square&logo=gitlab&logoColor=F4F4F5" alt="GitLab CI" />
-      <img src="https://img.shields.io/badge/CircleCI-0B0B0F?style=flat-square&logo=circleci&logoColor=F4F4F5" alt="CircleCI" />
-      <img src="https://img.shields.io/badge/CloudBees-0B0B0F?style=flat-square&logo=cloudbees&logoColor=F4F4F5" alt="CloudBees" />
-      <img src="https://img.shields.io/badge/Apache-0B0B0F?style=flat-square&logo=apache&logoColor=F4F4F5" alt="Apache" />
-      <img src="https://img.shields.io/badge/Apache_Maven-0B0B0F?style=flat-square&logo=apachemaven&logoColor=F4F4F5" alt="Apache Maven" />
-      <img src="https://img.shields.io/badge/Git-0B0B0F?style=flat-square&logo=git&logoColor=F4F4F5" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-0B0B0F?style=flat-square&logo=github&logoColor=F4F4F5" alt="GitHub" />
-      <img src="https://img.shields.io/badge/GitLab-0B0B0F?style=flat-square&logo=gitlab&logoColor=F4F4F5" alt="GitLab" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Databases</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Amazon_DynamoDB-0B0B0F?style=flat-square&logo=amazondynamodb&logoColor=F4F4F5" alt="Amazon DynamoDB" />
-      <img src="https://img.shields.io/badge/Cassandra-0B0B0F?style=flat-square&logo=apachecassandra&logoColor=F4F4F5" alt="Apache Cassandra" />
-      <img src="https://img.shields.io/badge/MongoDB-0B0B0F?style=flat-square&logo=mongodb&logoColor=F4F4F5" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/SQL_Server-0B0B0F?style=flat-square&logo=microsoftsqlserver&logoColor=F4F4F5" alt="Microsoft SQL Server" />
-      <img src="https://img.shields.io/badge/MySQL-0B0B0F?style=flat-square&logo=mysql&logoColor=F4F4F5" alt="MySQL" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Data & AI</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/PyTorch-0B0B0F?style=flat-square&logo=pytorch&logoColor=F4F4F5" alt="PyTorch" />
-      <img src="https://img.shields.io/badge/TensorFlow-0B0B0F?style=flat-square&logo=tensorflow&logoColor=F4F4F5" alt="TensorFlow" />
-      <img src="https://img.shields.io/badge/NumPy-0B0B0F?style=flat-square&logo=numpy&logoColor=F4F4F5" alt="NumPy" />
-      <img src="https://img.shields.io/badge/Pandas-0B0B0F?style=flat-square&logo=pandas&logoColor=F4F4F5" alt="Pandas" />
-      <img src="https://img.shields.io/badge/Matplotlib-0B0B0F?style=flat-square&logo=matplotlib&logoColor=F4F4F5" alt="Matplotlib" />
-      <img src="https://img.shields.io/badge/Plotly-0B0B0F?style=flat-square&logo=plotly&logoColor=F4F4F5" alt="Plotly" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Languages</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-0B0B0F?style=flat-square&logo=python&logoColor=F4F4F5" alt="Python" />
-      <img src="https://img.shields.io/badge/Java-0B0B0F?style=flat-square&logo=openjdk&logoColor=F4F4F5" alt="Java" />
-    </td>
-  </tr>
-</table>
-
-</div>
+<img src="./stack.svg" width="100%" alt="Tech Stack: AWS, Cloudflare, Google Cloud, Netlify, Oracle, OpenStack, GitHub Actions, GitLab CI, CircleCI, CloudBees, Apache, Apache Maven, Git, GitHub, GitLab, Amazon DynamoDB, Apache Cassandra, MongoDB, SQL Server, MySQL, PyTorch, TensorFlow, NumPy, Pandas, Matplotlib, Plotly, Python, Java" />
 
 <br/>
 

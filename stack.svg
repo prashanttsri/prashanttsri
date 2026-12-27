@@ -1,0 +1,143 @@
+<svg viewBox="0 0 1200 426" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Obsidian card canvas -->
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07070A" />
+      <stop offset="50%" stop-color="#0D0D12" />
+      <stop offset="100%" stop-color="#060609" />
+    </linearGradient>
+
+    <!-- Soft top glass spotlight -->
+    <radialGradient id="spot" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09" />
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.015" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Outer chrome border -->
+    <linearGradient id="outerStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28" />
+      <stop offset="40%" stop-color="#52525B" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.16" />
+    </linearGradient>
+
+    <!-- Specular top edge -->
+    <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Pill fill -->
+    <linearGradient id="pillBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.085" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.025" />
+    </linearGradient>
+
+    <!-- Row separator -->
+    <linearGradient id="rowLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.02" />
+      <stop offset="15%" stop-color="#FFFFFF" stop-opacity="0.09" />
+      <stop offset="85%" stop-color="#FFFFFF" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02" />
+    </linearGradient>
+
+    <style>
+      .cat {
+        font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        fill: #E4E4E7;
+        letter-spacing: 0.4px;
+      }
+      .pill {
+        fill: url(#pillBg);
+        stroke: #FFFFFF;
+        stroke-opacity: 0.16;
+        stroke-width: 1;
+      }
+      .txt {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12px;
+        font-weight: 500;
+        fill: #F4F4F5;
+        text-anchor: middle;
+        letter-spacing: 0.2px;
+      }
+      .dot {
+        fill: #A1A1AA;
+      }
+    </style>
+  </defs>
+
+  <!-- Base Obsidian Glass Panel -->
+  <rect x="2" y="2" width="1196" height="422" rx="16" fill="url(#cardBg)" stroke="url(#outerStroke)" stroke-width="1.2" />
+  <rect x="2" y="2" width="1196" height="422" rx="16" fill="url(#spot)" />
+  <line x1="120" y1="2.8" x2="1080" y2="2.8" stroke="url(#edge)" stroke-width="1.1" />
+
+  <!-- Subtle column divider -->
+  <line x1="230" y1="26" x2="230" y2="400" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1" />
+
+  <!-- Row 1: Cloud & Platforms -->
+  <text x="42" y="54" class="cat">Cloud &amp; Platforms</text>
+  <g transform="translate(260, 32)">
+    <rect class="pill" x="0" y="0" width="76" height="32" rx="8" /><circle class="dot" cx="15" cy="16" r="2.2" /><text class="txt" x="43" y="20.5">AWS</text>
+    <rect class="pill" x="88" y="0" width="116" height="32" rx="8" /><circle class="dot" cx="103" cy="16" r="2.2" /><text class="txt" x="151" y="20.5">Cloudflare</text>
+    <rect class="pill" x="216" y="0" width="132" height="32" rx="8" /><circle class="dot" cx="231" cy="16" r="2.2" /><text class="txt" x="287" y="20.5">Google Cloud</text>
+    <rect class="pill" x="360" y="0" width="94" height="32" rx="8" /><circle class="dot" cx="375" cy="16" r="2.2" /><text class="txt" x="412" y="20.5">Netlify</text>
+    <rect class="pill" x="466" y="0" width="90" height="32" rx="8" /><circle class="dot" cx="481" cy="16" r="2.2" /><text class="txt" x="516" y="20.5">Oracle</text>
+    <rect class="pill" x="568" y="0" width="114" height="32" rx="8" /><circle class="dot" cx="583" cy="16" r="2.2" /><text class="txt" x="630" y="20.5">OpenStack</text>
+  </g>
+
+  <line x1="36" y1="96" x2="1164" y2="96" stroke="url(#rowLine)" stroke-width="1" />
+
+  <!-- Row 2: DevOps & CI/CD (two clean sub-rows) -->
+  <text x="42" y="156" class="cat">DevOps &amp; CI/CD</text>
+  <g transform="translate(260, 114)">
+    <rect class="pill" x="0" y="0" width="144" height="32" rx="8" /><circle class="dot" cx="15" cy="16" r="2.2" /><text class="txt" x="77" y="20.5">GitHub Actions</text>
+    <rect class="pill" x="156" y="0" width="110" height="32" rx="8" /><circle class="dot" cx="171" cy="16" r="2.2" /><text class="txt" x="216" y="20.5">GitLab CI</text>
+    <rect class="pill" x="278" y="0" width="102" height="32" rx="8" /><circle class="dot" cx="293" cy="16" r="2.2" /><text class="txt" x="334" y="20.5">CircleCI</text>
+    <rect class="pill" x="392" y="0" width="114" height="32" rx="8" /><circle class="dot" cx="407" cy="16" r="2.2" /><text class="txt" x="454" y="20.5">CloudBees</text>
+    <rect class="pill" x="518" y="0" width="92" height="32" rx="8" /><circle class="dot" cx="533" cy="16" r="2.2" /><text class="txt" x="569" y="20.5">Apache</text>
+    <rect class="pill" x="622" y="0" width="134" height="32" rx="8" /><circle class="dot" cx="637" cy="16" r="2.2" /><text class="txt" x="694" y="20.5">Apache Maven</text>
+  </g>
+  <g transform="translate(260, 158)">
+    <rect class="pill" x="0" y="0" width="72" height="32" rx="8" /><circle class="dot" cx="15" cy="16" r="2.2" /><text class="txt" x="41" y="20.5">Git</text>
+    <rect class="pill" x="84" y="0" width="92" height="32" rx="8" /><circle class="dot" cx="99" cy="16" r="2.2" /><text class="txt" x="135" y="20.5">GitHub</text>
+    <rect class="pill" x="188" y="0" width="92" height="32" rx="8" /><circle class="dot" cx="203" cy="16" r="2.2" /><text class="txt" x="239" y="20.5">GitLab</text>
+  </g>
+
+  <line x1="36" y1="212" x2="1164" y2="212" stroke="url(#rowLine)" stroke-width="1" />
+
+  <!-- Row 3: Databases -->
+  <text x="42" y="252" class="cat">Databases</text>
+  <g transform="translate(260, 230)">
+    <rect class="pill" x="0" y="0" width="154" height="32" rx="8" /><circle class="dot" cx="15" cy="16" r="2.2" /><text class="txt" x="82" y="20.5">Amazon DynamoDB</text>
+    <rect class="pill" x="166" y="0" width="158" height="32" rx="8" /><circle class="dot" cx="181" cy="16" r="2.2" /><text class="txt" x="250" y="20.5">Apache Cassandra</text>
+    <rect class="pill" x="336" y="0" width="104" height="32" rx="8" /><circle class="dot" cx="351" cy="16" r="2.2" /><text class="txt" x="393" y="20.5">MongoDB</text>
+    <rect class="pill" x="452" y="0" width="116" height="32" rx="8" /><circle class="dot" cx="467" cy="16" r="2.2" /><text class="txt" x="515" y="20.5">SQL Server</text>
+    <rect class="pill" x="580" y="0" width="88" height="32" rx="8" /><circle class="dot" cx="595" cy="16" r="2.2" /><text class="txt" x="629" y="20.5">MySQL</text>
+  </g>
+
+  <line x1="36" y1="284" x2="1164" y2="284" stroke="url(#rowLine)" stroke-width="1" />
+
+  <!-- Row 4: Data & AI -->
+  <text x="42" y="324" class="cat">Data &amp; AI</text>
+  <g transform="translate(260, 302)">
+    <rect class="pill" x="0" y="0" width="96" height="32" rx="8" /><circle class="dot" cx="15" cy="16" r="2.2" /><text class="txt" x="53" y="20.5">PyTorch</text>
+    <rect class="pill" x="108" y="0" width="118" height="32" rx="8" /><circle class="dot" cx="123" cy="16" r="2.2" /><text class="txt" x="172" y="20.5">TensorFlow</text>
+    <rect class="pill" x="238" y="0" width="88" height="32" rx="8" /><circle class="dot" cx="253" cy="16" r="2.2" /><text class="txt" x="287" y="20.5">NumPy</text>
+    <rect class="pill" x="338" y="0" width="92" height="32" rx="8" /><circle class="dot" cx="353" cy="16" r="2.2" /><text class="txt" x="389" y="20.5">Pandas</text>
+    <rect class="pill" x="442" y="0" width="114" height="32" rx="8" /><circle class="dot" cx="457" cy="16" r="2.2" /><text class="txt" x="504" y="20.5">Matplotlib</text>
+    <rect class="pill" x="568" y="0" width="88" height="32" rx="8" /><circle class="dot" cx="583" cy="16" r="2.2" /><text class="txt" x="617" y="20.5">Plotly</text>
+  </g>
+
+  <line x1="36" y1="354" x2="1164" y2="354" stroke="url(#rowLine)" stroke-width="1" />
+
+  <!-- Row 5: Languages -->
+  <text x="42" y="387" class="cat">Languages</text>
+  <g transform="translate(260, 365)">
+    <rect class="pill" x="0" y="0" width="92" height="32" rx="8" /><circle class="dot" cx="15" cy="16" r="2.2" /><text class="txt" x="51" y="20.5">Python</text>
+    <rect class="pill" x="104" y="0" width="80" height="32" rx="8" /><circle class="dot" cx="119" cy="16" r="2.2" /><text class="txt" x="149" y="20.5">Java</text>
+  </g>
+</svg>
