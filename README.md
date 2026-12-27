@@ -31,7 +31,7 @@
 
 <br/>
 
-### `02` — Technical Focus
+### Technical Focus
 
 <img src="./assets/bento/technical-focus.svg" width="100%" alt="Technical Focus — Cloud Computing (AWS, Google Cloud, cloud infrastructure, static hosting, CDN, scalable deployments), DevOps & Automation (Docker, Kubernetes, CI/CD, GitHub Actions, Linux administration, shell scripting), Software Engineering (Java, Python, Git workflows, developer tools, software architecture), Databases & Data (MySQL, MongoDB, DynamoDB, SQL Server, data modeling, analytics workflows)." />
 
@@ -41,7 +41,7 @@
 
 <br/>
 
-### `03` — Technology Stack
+### Technology Stack
 
 <img src="./assets/tech-stack.svg" width="100%" alt="Technology Stack — Core Focus: AWS, Docker, Kubernetes, GitHub Actions, Linux, Shell Scripting, Java, Python, Git, GitHub, MongoDB, MySQL. Exploring / Exposure: Google Cloud, Cloudflare, Oracle, OpenStack, Netlify, GitLab CI, CircleCI, CloudBees, GitLab, Apache, Apache Maven, SQL Server, Amazon DynamoDB, Apache Cassandra, NumPy, Pandas, Matplotlib, Plotly, PyTorch, TensorFlow." />
 
@@ -51,7 +51,7 @@
 
 <br/>
 
-### `04` — Featured Projects
+### Featured Projects
 
 <table width="100%" cellpadding="12" cellspacing="0">
   <tr>
@@ -97,7 +97,7 @@
 
 <br/>
 
-### `05` — Analytics
+### Analytics
 
 <img src="./assets/analytics-header.svg" width="100%" alt="GitHub Analytics & Activity — Live Metrics" />
 
@@ -136,7 +136,7 @@
 
 <br/>
 
-### `06` — Connect
+### Connect
 
 <div align="center">
 
