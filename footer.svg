@@ -1,0 +1,17 @@
+<svg viewBox="0 0 1200 84" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050507" />
+      <stop offset="50%" stop-color="#0E0E13" />
+      <stop offset="100%" stop-color="#050507" />
+    </linearGradient>
+    <linearGradient id="fedge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="84" rx="14" fill="url(#fbg)" stroke="#27272A" stroke-width="1" />
+  <line x1="160" y1="0.8" x2="1040" y2="0.8" stroke="url(#fedge)" stroke-width="1" />
+  <text x="600" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="3.2" fill="#71717A" text-anchor="middle">BUILD   •   AUTOMATE   •   SCALE</text>
+</svg>

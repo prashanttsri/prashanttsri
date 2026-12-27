@@ -1,11 +1,13 @@
 <div align="center">
 
-<!-- Obsidian Liquid-Glass Hero Banner -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050507,50:111116,100:050507&height=210&section=header&text=PRASHANT%20SRIVASTAVA&fontSize=42&fontColor=F4F4F5&fontAlignY=42&desc=CLOUD%20%E2%80%A2%20AWS%20%E2%80%A2%20DEVOPS%20%E2%80%A2%20SCALABLE%20INFRASTRUCTURE&descSize=14&descColor=A1A1AA&descAlignY=65" width="100%" alt="Prashant Srivastava" />
+<!-- True Glossy Black Liquid-Glass Hero Banner -->
+<img src="./header.svg" width="100%" alt="Prashant Srivastava" />
+
+<br/>
 
 <!-- Monochromatic Typing Subtitle -->
 <a href="https://github.com/prashanttsri">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=E4E4E7&center=true&vCenter=true&width=640&height=36&lines=B.Tech+CS+Student+%7C+Cloud+%26+DevOps+Enthusiast;Designing+Scalable+Infrastructure+on+AWS;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+CI%2FCD+%E2%80%A2+Linux+Automation" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=E4E4E7&center=true&vCenter=true&width=680&height=34&lines=B.Tech+CS+Student+%7C+Cloud+%26+DevOps+Enthusiast;Designing+Scalable+Infrastructure+on+AWS;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+CI%2FCD+%E2%80%A2+Linux+Automation" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -30,7 +32,7 @@
 
 <br/>
 
----
+<img src="./divider.svg" width="100%" alt="" />
 
 ### `01` — About
 
@@ -59,7 +61,7 @@
 
 <br/>
 
----
+<img src="./divider.svg" width="100%" alt="" />
 
 ### `02` — Stack
 
@@ -69,7 +71,7 @@
   <tr>
     <td width="22%"><strong>Cloud & Platforms</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/AWS-0B0B0F?style=flat-square&logo=amazon-aws&logoColor=F4F4F5" alt="AWS" />
+      <img src="https://img.shields.io/badge/AWS-0B0B0F?style=flat-square&logo=amazonwebservices&logoColor=F4F4F5" alt="AWS" />
       <img src="https://img.shields.io/badge/Cloudflare-0B0B0F?style=flat-square&logo=cloudflare&logoColor=F4F4F5" alt="Cloudflare" />
       <img src="https://img.shields.io/badge/Google_Cloud-0B0B0F?style=flat-square&logo=googlecloud&logoColor=F4F4F5" alt="Google Cloud" />
       <img src="https://img.shields.io/badge/Netlify-0B0B0F?style=flat-square&logo=netlify&logoColor=F4F4F5" alt="Netlify" />
@@ -125,7 +127,7 @@
 
 <br/>
 
----
+<img src="./divider.svg" width="100%" alt="" />
 
 ### `03` — Metrics
 
@@ -157,11 +159,4 @@
 
 <br/>
 
----
-
-<div align="center">
-
-<!-- Minimal Footer Bar -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050507,50:111116,100:050507&height=90&section=footer&text=BUILD%20%E2%80%A2%20AUTOMATE%20%E2%80%A2%20SCALE&fontSize=14&fontColor=71717A&fontAlignY=62" width="100%" alt="Footer" />
-
-</div>
+<img src="./footer.svg" width="100%" alt="Build • Automate • Scale" />
