@@ -58,4 +58,4 @@ GitHub strips custom CSS/JS inside `README.md` and rate-limits high volumes of s
 - **Bento focus cards:** Edit the files under `assets/bento/`.
 - **Tech stack pills:** Edit `assets/tech-stack.svg` (`pCore` = purple core focus dot, `pExp` = chrome exploring/exposure dot).
 - **Featured projects:** Update the 2×2 table in `README.md`.
-- **Analytics cards:** Dynamic stats use `github-readme-stats.shion.dev`, `streak-stats.demolab.com`, `github-profile-trophy.vercel.app`, and `komarev.com`.
+- **Analytics cards:** Dynamic stats use `github-readme-stats.shion.dev`, `streak-stats.demolab.com`, `github-readme-activity-graph.vercel.app`, and `komarev.com`.

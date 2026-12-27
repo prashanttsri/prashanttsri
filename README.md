@@ -146,7 +146,7 @@
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=prashanttsri&theme=darkhub&no-bg=true&no-frame=false&margin-w=6&column=7&title=Stars,Followers,Commit,Repositories,PullRequest,Issues,Reviews" width="96%" alt="GitHub Trophies" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=prashanttsri&bg_color=08090C&color=F5F5F7&line=8B5CF6&point=B794F6&area=true&area_color=8B5CF6&hide_border=false&border_color=393B44&radius=12" width="96%" alt="Contribution Activity Graph" />
 
 <br/><br/>
 
