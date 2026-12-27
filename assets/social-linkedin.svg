@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="40" viewBox="0 0 144 40">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#18191F" />
+      <stop offset="100%" stop-color="#0B0C10" />
+    </linearGradient>
+    <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F5F7" stop-opacity="0.34" />
+      <stop offset="50%" stop-color="#393B44" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#B794F6" stop-opacity="0.28" />
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="142.5" height="38.5" rx="10" fill="url(#bg)" stroke="url(#border)" stroke-width="1" />
+  <line x1="18" y1="1.2" x2="126" y2="1.2" stroke="#F5F5F7" stroke-opacity="0.32" stroke-width="0.8" />
+  <g transform="translate(18, 12)" fill="#F5F5F7">
+    <path d="M1.9 0A1.9 1.9 0 0 0 0 1.9v12.2A1.9 1.9 0 0 0 1.9 16h12.2a1.9 1.9 0 0 0 1.9-1.9V1.9A1.9 1.9 0 0 0 14.1 0H1.9zm2.8 6.1v7.3H2.4V6.1h2.3zM3.6 2.7a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM13.6 13.4h-2.3V9.6c0-.9-.3-1.5-1.1-1.5-.6 0-1 .4-1.2.8-.1.2-.1.4-.1.6v3.9H6.6V6.1h2.2v1c.3-.5.9-1.2 2.2-1.2 1.6 0 2.6 1 2.6 3.2v4.3z"/>
+  </g>
+  <text x="84" y="24.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#F5F5F7" text-anchor="middle">LINKEDIN</text>
+</svg>

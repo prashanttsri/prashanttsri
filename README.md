@@ -1,106 +1,191 @@
 <div align="center">
 
-<!-- True Glossy Black Liquid-Glass Hero Banner -->
-<img src="./header.svg" width="100%" alt="Prashant Srivastava" />
-
-<br/>
-
-<!-- Monochromatic Typing Subtitle -->
+<!-- Flagship Obsidian Liquid-Glass Hero -->
 <a href="https://github.com/prashanttsri">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=E4E4E7&center=true&vCenter=true&width=680&height=34&lines=B.Tech+CS+Student+%7C+Cloud+%26+DevOps+Enthusiast;Designing+Scalable+Infrastructure+on+AWS;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+CI%2FCD+%E2%80%A2+Linux+Automation" alt="Typing SVG" />
+  <img src="./assets/obsidian-hero.svg" width="100%" alt="Prashant Srivastava — Building Beyond the Code. Exploring software engineering, cloud infrastructure, automation, and scalable digital systems." />
 </a>
 
 <br/>
 
-<!-- Self-Hosted Obsidian Glass Social Pills (Zero Rate-Limiting) -->
+<!-- Primary Navigation & Social Links (Self-Hosted Glass SVGs — Zero Rate-Limiting) -->
 <p>
+  <a href="https://github.com/prashanttsri">
+    <img src="./assets/social-github.svg" height="40" alt="GitHub" />
+  </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/prashant-srivastava-a08982282/">
-    <img src="./social-linkedin.svg" height="40" alt="LinkedIn" />
+    <img src="./assets/social-linkedin.svg" height="40" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="https://instagram.com/prashanttsri">
-    <img src="./social-instagram.svg" height="40" alt="Instagram" />
+    <img src="./assets/social-instagram.svg" height="40" alt="Instagram" />
   </a>
   &nbsp;
   <a href="mailto:prashantsri2004@gmail.com">
-    <img src="./social-email.svg" height="40" alt="Email" />
+    <img src="./assets/social-email.svg" height="40" alt="Email" />
   </a>
 </p>
 
-<!-- Subtle Monochrome Profile Views Counter -->
-<img src="https://komarev.com/ghpvc/?username=prashanttsri&label=PROFILE+VIEWS&color=18181B&style=flat-square&labelColor=09090B" alt="Profile Views" />
-
 </div>
 
 <br/>
 
-<img src="./divider.svg" width="100%" alt="" />
+<img src="./assets/section-divider.svg" width="100%" alt="" />
 
-### `01` — About
+<br/>
 
-> I'm **Prashant Srivastava**, a B.Tech Computer Science student focused on **Cloud Computing**, **AWS**, and **DevOps**. I build cloud-native projects and explore how modern, scalable infrastructure is engineered and automated.
+<!-- 01 — About -->
+<img src="./assets/about-panel.svg" width="100%" alt="Profile: B.Tech Computer Science student focused on cloud computing, AWS, and DevOps engineering. Designing practical projects around cloud hosting, containerization, automation pipelines, and data analysis." />
 
-<table width="100%">
+> **Currently exploring:** AWS (IAM, S3, EC2, CloudFront) · Docker & Kubernetes · CI/CD pipelines · Infrastructure automation · Linux & Shell Scripting · Static website hosting & cloud deployments.
+
+<br/>
+
+<img src="./assets/section-divider.svg" width="100%" alt="" />
+
+<br/>
+
+### `02` — Technical Focus
+
+<table width="100%" border="0" cellpadding="6" cellspacing="0">
   <tr>
     <td width="50%" valign="top">
-      <br/>
-      <strong>CURRENT FOCUS</strong><br/><br/>
-      <code>AWS</code> &nbsp; IAM · S3 · EC2 · CloudFront<br/>
-      <code>CONTAINERS</code> &nbsp; Docker & Kubernetes<br/>
-      <code>AUTOMATION</code> &nbsp; CI/CD Pipelines
-      <br/><br/>
+      <img src="./assets/bento/cloud-card.svg" width="100%" alt="Cloud Computing: AWS, Google Cloud, cloud infrastructure, static hosting, CDN, and scalable deployments." />
     </td>
     <td width="50%" valign="top">
-      <br/>
-      <strong>INFRASTRUCTURE & OPS</strong><br/><br/>
-      <code>SYSTEMS</code> &nbsp; Linux & Shell Scripting<br/>
-      <code>DELIVERY</code> &nbsp; Static Hosting & Cloud Deploys<br/>
-      <code>GOAL</code> &nbsp; Reliable, Scalable Architecture
-      <br/><br/>
+      <img src="./assets/bento/devops-card.svg" width="100%" alt="DevOps & Automation: Docker, Kubernetes, CI/CD, GitHub Actions, Linux administration, and shell scripting." />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/bento/software-card.svg" width="100%" alt="Software Engineering: Java, Python, Git workflows, developer tools, and structured software architecture." />
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/bento/database-card.svg" width="100%" alt="Databases & Data: MySQL, MongoDB, DynamoDB, SQL Server, data modeling, and analytics workflows." />
     </td>
   </tr>
 </table>
 
 <br/>
 
-<img src="./divider.svg" width="100%" alt="" />
-
-### `02` — Stack
-
-<img src="./stack.svg" width="100%" alt="Tech Stack: AWS, Cloudflare, Google Cloud, Netlify, Oracle, OpenStack, GitHub Actions, GitLab CI, CircleCI, CloudBees, Apache, Apache Maven, Git, GitHub, GitLab, Amazon DynamoDB, Apache Cassandra, MongoDB, SQL Server, MySQL, PyTorch, TensorFlow, NumPy, Pandas, Matplotlib, Plotly, Python, Java" />
+<img src="./assets/section-divider.svg" width="100%" alt="" />
 
 <br/>
 
-<img src="./divider.svg" width="100%" alt="" />
+### `03` — Technology Stack
 
-### `03` — Metrics
+<img src="./assets/tech-stack.svg" width="100%" alt="Technology Stack — Core Focus: AWS, Docker, Kubernetes, GitHub Actions, Linux, Shell Scripting, Java, Python, Git, GitHub, MongoDB, MySQL. Exploring / Exposure: Google Cloud, Cloudflare, Oracle, OpenStack, Netlify, GitLab CI, CircleCI, CloudBees, GitLab, Apache, Apache Maven, SQL Server, Amazon DynamoDB, Apache Cassandra, NumPy, Pandas, Matplotlib, Plotly, PyTorch, TensorFlow." />
+
+<br/>
+
+<img src="./assets/section-divider.svg" width="100%" alt="" />
+
+<br/>
+
+### `04` — Featured Projects
+
+<table width="100%" cellpadding="12" cellspacing="0">
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/prashanttsri/S3-CloudFront-Static-Site-Hosting">S3-CloudFront-Static-Site-Hosting</a></strong></p>
+      <p>Hosting a static portfolio site on AWS using S3, CloudFront, Origin Access Control (OAC), and WAF.</p>
+      <p><code>AWS S3</code> &nbsp; <code>CloudFront</code> &nbsp; <code>OAC</code> &nbsp; <code>WAF</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/prashanttsri/Task-Management-Assistant">Task-Management-Assistant</a></strong></p>
+      <p>Chrome extension designed to boost productivity by blocking distracting websites based on active study or work tasks, with manual block controls.</p>
+      <p><code>Chrome Extension</code> &nbsp; <code>Automation</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/prashanttsri/Industrial-Telemetry-Equality-Analysis">Industrial-Telemetry-Equality-Analysis</a></strong></p>
+      <p>Data analytics project focused on machine downtime monitoring and employee compensation equality classification.</p>
+      <p><code>Data Analytics</code> &nbsp; <code>Classification</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/prashanttsri/online-retail-sales-analysis">online-retail-sales-analysis</a></strong></p>
+      <p>Data analysis project on online retail sales using Excel, covering data cleaning, revenue trend analysis, customer insights, and market expansion visualization.</p>
+      <p><code>Excel</code> &nbsp; <code>Data Cleaning</code> &nbsp; <code>Visualization</code></p>
+    </td>
+  </tr>
+</table>
+
+<div align="right">
+  <sub><a href="https://github.com/prashanttsri?tab=repositories">View all public repositories →</a></sub>
+</div>
+
+<br/>
+
+<img src="./assets/section-divider.svg" width="100%" alt="" />
+
+<br/>
+
+### `05` — Analytics
+
+<img src="./assets/analytics-header.svg" width="100%" alt="GitHub Analytics & Activity — Live Metrics" />
+
+<br/>
 
 <div align="center">
 
-<!-- Row 1: GitHub Stats + Top Languages -->
-<table border="0">
+<table border="0" cellpadding="6" cellspacing="0">
   <tr>
     <td align="center" width="58%">
-      <img height="175" src="https://github-readme-stats.shion.dev/api?username=prashanttsri&show_icons=true&include_all_commits=true&count_private=false&bg_color=0A0A0C&title_color=F4F4F5&text_color=A1A1AA&icon_color=E4E4E7&border_color=27272A&border_radius=10" alt="GitHub Stats" />
+      <img height="175" src="https://github-readme-stats.shion.dev/api?username=prashanttsri&show_icons=true&include_all_commits=true&count_private=false&bg_color=08090C&title_color=F5F5F7&text_color=92949F&icon_color=B794F6&border_color=393B44&border_radius=12" alt="GitHub Stats" />
     </td>
     <td align="center" width="42%">
-      <img height="175" src="https://github-readme-stats.shion.dev/api/top-langs/?username=prashanttsri&layout=compact&include_all_commits=true&count_private=false&bg_color=0A0A0C&title_color=F4F4F5&text_color=A1A1AA&border_color=27272A&border_radius=10" alt="Top Languages" />
+      <img height="175" src="https://github-readme-stats.shion.dev/api/top-langs/?username=prashanttsri&layout=compact&include_all_commits=true&count_private=false&bg_color=08090C&title_color=F5F5F7&text_color=92949F&border_color=393B44&border_radius=12" alt="Top Languages" />
     </td>
   </tr>
 </table>
 
 <br/>
 
-<!-- Row 2: Contribution Streak -->
-<img src="https://streak-stats.demolab.com/?user=prashanttsri&background=0A0A0C&border=27272A&border_radius=10&stroke=27272A&ring=E4E4E7&fire=F4F4F5&currStreakNum=F4F4F5&sideNums=F4F4F5&currStreakLabel=A1A1AA&sideLabels=A1A1AA&dates=71717A" width="68%" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=prashanttsri&background=08090C&border=393B44&border_radius=12&stroke=25262D&ring=8B5CF6&fire=B794F6&currStreakNum=F5F5F7&sideNums=F5F5F7&currStreakLabel=92949F&sideLabels=92949F&dates=92949F" width="70%" alt="Contribution Streak" />
 
 <br/><br/>
 
-<!-- Row 3: Monochrome Trophies -->
 <img src="https://github-profile-trophy.vercel.app/?username=prashanttsri&theme=darkhub&no-bg=true&no-frame=false&margin-w=6&column=7&title=Stars,Followers,Commit,Repositories,PullRequest,Issues,Reviews" width="96%" alt="GitHub Trophies" />
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=prashanttsri&label=PROFILE+VIEWS&color=8B5CF6&style=flat-square&labelColor=08090C" alt="Profile Views" />
 
 </div>
 
 <br/>
 
-<img src="./footer.svg" width="100%" alt="Build • Automate • Scale" />
+<img src="./assets/section-divider.svg" width="100%" alt="" />
+
+<br/>
+
+### `06` — Connect
+
+<div align="center">
+
+<p>Open to collaborating on cloud infrastructure, DevOps automation, and software engineering projects.</p>
+
+<p>
+  <a href="https://github.com/prashanttsri">
+    <img src="./assets/social-github.svg" height="40" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/prashant-srivastava-a08982282/">
+    <img src="./assets/social-linkedin.svg" height="40" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://instagram.com/prashanttsri">
+    <img src="./assets/social-instagram.svg" height="40" alt="Instagram" />
+  </a>
+  &nbsp;
+  <a href="mailto:prashantsri2004@gmail.com">
+    <img src="./assets/social-email.svg" height="40" alt="Email" />
+  </a>
+</p>
+
+<br/>
+
+<img src="./assets/footer.svg" width="100%" alt="Prashant Srivastava — Software Engineering · Cloud · DevOps · Automation" />
+
+</div>
