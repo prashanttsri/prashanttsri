@@ -35,7 +35,7 @@
 <br/>
 
 <!-- 01 — About -->
-<img src="./assets/about-panel.svg" width="100%" alt="Profile: B.Tech Computer Science student focused on cloud computing, AWS, and DevOps engineering. Designing practical projects around cloud hosting, containerization, automation pipelines, and data analysis." />
+<img src="./assets/about-panel.svg" width="100%" alt="Profile: Software Engineer focused on cloud computing, AWS, and DevOps engineering. Designing practical projects around cloud hosting, containerization, automation pipelines, and data analysis." />
 
 > **Currently exploring:** AWS (IAM, S3, EC2, CloudFront) · Docker & Kubernetes · CI/CD pipelines · Infrastructure automation · Linux & Shell Scripting · Static website hosting & cloud deployments.
 
@@ -85,6 +85,13 @@
 ### `04` — Featured Projects
 
 <table width="100%" cellpadding="12" cellspacing="0">
+  <tr>
+    <td colspan="2" valign="top">
+      <p><strong><a href="https://github.com/prashanttsri/twiggy-genie">twiggy-genie</a></strong> &nbsp;·&nbsp; <a href="https://twiggy-genie-stvq.onrender.com">Live Demo</a></p>
+      <p>Conversational food-ordering web app and remote MCP server (Streamable HTTP) sharing eight typed tools and server-side commerce rules across 120 restaurants and 3,000 dishes.</p>
+      <p><code>Python</code> &nbsp; <code>MCP</code> &nbsp; <code>Docker</code> &nbsp; <code>SQLite</code> &nbsp; <code>Render</code></p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong><a href="https://github.com/prashanttsri/S3-CloudFront-Static-Site-Hosting">S3-CloudFront-Static-Site-Hosting</a></strong></p>
