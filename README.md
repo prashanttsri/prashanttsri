@@ -47,24 +47,7 @@
 
 ### `02` — Technical Focus
 
-<table width="100%" border="0" cellpadding="6" cellspacing="0">
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/bento/cloud-card.svg" width="100%" alt="Cloud Computing: AWS, Google Cloud, cloud infrastructure, static hosting, CDN, and scalable deployments." />
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/bento/devops-card.svg" width="100%" alt="DevOps & Automation: Docker, Kubernetes, CI/CD, GitHub Actions, Linux administration, and shell scripting." />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/bento/software-card.svg" width="100%" alt="Software Engineering: Java, Python, Git workflows, developer tools, and structured software architecture." />
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/bento/database-card.svg" width="100%" alt="Databases & Data: MySQL, MongoDB, DynamoDB, SQL Server, data modeling, and analytics workflows." />
-    </td>
-  </tr>
-</table>
+<img src="./assets/bento/technical-focus.svg" width="100%" alt="Technical Focus — Cloud Computing (AWS, Google Cloud, cloud infrastructure, static hosting, CDN, scalable deployments), DevOps & Automation (Docker, Kubernetes, CI/CD, GitHub Actions, Linux administration, shell scripting), Software Engineering (Java, Python, Git workflows, developer tools, software architecture), Databases & Data (MySQL, MongoDB, DynamoDB, SQL Server, data modeling, analytics workflows)." />
 
 <br/>
 
